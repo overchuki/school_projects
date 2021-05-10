@@ -1,0 +1,69 @@
+#tab1 {
+	margin-left: 50px;
+}
+
+.tabs1 {
+	background:	#8A2BE2;
+	border-radius: 7px 7px 0 0;
+	margin: 0 0 0 10px;
+	padding: 5px 25px 5px 25px;
+	font-size: 200%;
+}
+
+.tabs1:hover {
+	cursor: pointer;
+	padding: 10px 25px 5px 30px;
+	margin: 0 -5px 0 5px;
+}
+
+.activeTabs1 {
+	background: #1E90FF;
+	border-radius: 7px 7px 0 0;
+	margin: 0 -5px 0 5px;
+	padding: 15px 25px 5px 30px;
+	font-size: 200%;
+}
+
+.allTabs {
+	float: left;
+	margin-top: -41px;
+}
+
+.activeTabs {
+	background: #1E90FF;
+	border-radius: 7px 7px 0 0;
+	margin: 0 -5px 0 5px;
+	padding: 15px 30px 5px 30px;
+	font-size: 200%;
+}
+
+.activeTabs:hover {
+	cursor: pointer;
+}
+
+.tabs {
+	background:	#8A2BE2;
+	border-radius: 7px 7px 0 0;
+	margin: 0 0 0 10px;
+	padding: 5px 25px 5px 25px;
+	font-size: 200%;
+}
+
+.tabs:hover {
+	cursor: pointer;
+	padding: 10px 30px 5px 30px;
+	margin: 0 -5px 0 5px;
+}
+
+.activeBody {
+	background: #1E90FF;
+	border-radius: 0 5px 5px 5px;
+	display: block;
+	padding: 10px 0 200px 10px;
+	margin: 154px 50px 0 50px;
+	font-size: 110%;
+}
+
+.body {
+	display: none;
+}

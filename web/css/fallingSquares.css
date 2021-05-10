@@ -1,0 +1,25 @@
+body{
+    margin: 0px;
+    margin-top: 7px;
+    padding: 0px;
+}
+#score{
+    margin: 2px;
+}
+.dir{
+    position: absolute;
+    left: 5%;
+    top: 37%;
+}
+.title{
+    position: absolute;
+    left:10%;
+    top: 30%;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+#leadBoard{
+    position: absolute;
+    left: 80%;
+    top: 25%;
+}

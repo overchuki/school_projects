@@ -1,0 +1,83 @@
+.loading {
+	display: inline;
+	float: left;
+	margin: 20% 0 0 40%;
+}
+
+.cube1 {
+	width: 50px;
+	height: 50px;
+	background-color: red;
+	position: relative;
+	animation-name: cubes1;
+	animation-duration: 4s;
+	animation-iteration-count: 1;
+}
+
+@keyframes cubes1 {
+	0% {background-color: red; left: 0px; top: 0px;}
+	25% {background-color: yellow; left: 100px; top: 0px;}
+	50% {background-color: blue; left: 100px; top: 100px;}
+	75% {background-color: green; left: 0px; top: 100px;}
+	100% {background-color: red; left: 0px; top: 0px;}
+}
+
+.cube2 {
+	width: 50px;
+	height: 50px;
+	background-color: yellow;
+	position: relative;
+	animation-name: cubes2;
+	animation-duration: 4s;
+	left: 100px;
+	top: -50px;
+	animation-iteration-count: 1;
+}
+
+@keyframes cubes2 {
+	0% {background-color: yellow; left: 100px; top: -50px;}
+	25% {background-color: blue; left: 100px; top: 50px;}
+	50% {background-color: green; left: 0px; top: 50px;}
+	75% {background-color: red; left: 0px; top: -50px;}
+	100% {background-color: yellow; left: 100px; top: -50px;}
+}
+
+.cube3 {
+	width: 50px;
+	height: 50px;
+	background-color: blue;
+	position: relative;
+	animation-name: cubes3;
+	animation-duration: 4s;
+	left: 100px;
+	top: 0px;
+	animation-iteration-count: 1;
+}
+
+@keyframes cubes3 {
+	0% {background-color: blue; left: 100px; top: 0px;}
+	25% {background-color: green; left: 0px; top: 0px;}
+	50% {background-color: red; left: 0px; top: -100px;}
+	75% {background-color: yellow; left: 100px; top: -100px;}
+	100% {background-color: blue; left: 100px; top: 0px;}
+}
+
+.cube4 {
+	width: 50px;
+	height: 50px;
+	background-color: green;
+	position: relative;
+	animation-name: cubes4;
+	animation-duration: 4s;
+	left: 0px;
+	top: -50px;
+	animation-iteration-count: 1;
+}
+
+@keyframes cubes4 {
+	0% {background-color: green; left: 0px; top: -50px;}
+	25% {background-color: red; left: 0px; top: -150px;}
+	50% {background-color: yellow; left: 100px; top: -150px;}
+	75% {background-color: blue; left: 100px; top: -50px;}
+	100% {background-color: green; left: 0px; top: -50px;}
+}

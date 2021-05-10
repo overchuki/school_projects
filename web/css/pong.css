@@ -1,0 +1,27 @@
+#but{
+    font: 30px arial;
+    border-radius: 15px;
+    border: none;
+    margin-top: 50px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background: blueviolet;
+
+}
+
+@keyframes anim {
+    0%{
+        background: blueviolet;
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+#but:hover{
+    cursor: pointer;
+    animation: anim;
+    animation-duration: 2s;
+}

@@ -1,0 +1,183 @@
+@keyframes uno {
+    12.5%{left: 48%;
+        top: 19%;
+        transform: rotate(-180deg);
+        background: lawngreen;}
+    25%{left: 50.5%;
+        top: 34%;
+        transform: rotate(-360deg);
+        background: blue;}
+    37.5%{left: 58%;
+        top: 40.5%;
+        transform: rotate(-540deg);
+        background: yellow;}
+    50%{left: 50.5%;
+        top: 46%;
+        transform: rotate(-720deg);
+        background: red;}
+    62.5%{left: 48%;
+        top: 60%;
+        transform: rotate(-900deg);
+        background: lawngreen;}
+    75%{left: 44.5%;
+        top: 46%;
+        transform: rotate(-1080deg);
+        background: blue;}
+    87.5%{left: 37%;
+        top: 40.5%;
+        transform: rotate(-1260deg);
+        background: yellow;}
+    100%{left: 44.5%;
+        top: 34%;
+        transform: rotate(-1440deg);
+        background: red;}
+}
+
+@keyframes dos {
+    12.5%{left: 58%;
+        top: 40.5%;
+        transform: rotate(-180deg);
+        background: blue;}
+    25%{left: 50.5%;
+        top: 46%;
+        transform: rotate(-360deg);
+        background: yellow;}
+    37.5%{left: 48%;
+        top: 60%;
+        transform: rotate(-540deg);
+        background: red;}
+    50%{left: 44.5%;
+        top: 46%;
+        transform: rotate(-720deg);
+        background: lawngreen;}
+    62.5%{left: 37%;
+        top: 40.5%;
+        transform: rotate(-900deg);
+        background: blue;}
+    75%{left: 44.5%;
+        top: 34%;
+        transform: rotate(-1080deg);
+        background: yellow;}
+    87.5%{left: 48%;
+        top: 19%;
+        transform: rotate(-1260deg);
+        background: red;}
+    100%{left: 50.5%;
+        top: 34%;
+        transform: rotate(-1440deg);
+        background: lawngreen;}
+}
+
+@keyframes tres {
+    12.5%{left: 37%;
+        top: 40.5%;
+        transform: rotate(-180deg);
+        background: red;}
+    25%{left: 44.5%;
+        top: 34%;
+        transform: rotate(-360deg);
+        background: lawngreen;}
+    37.5%{left: 48%;
+        top: 19%;
+        transform: rotate(-540deg);
+        background: blue;}
+    50%{left: 50.5%;
+        top: 34%;
+        transform: rotate(-720deg);
+        background: yellow;}
+    62.5%{left: 58%;
+        top: 40.5%;
+        transform: rotate(-900deg);
+        background: red;}
+    75%{left: 50.5%;
+        top: 46%;
+        transform: rotate(-1080deg);
+        background: lawngreen;}
+    87.5%{left: 48%;
+        top: 60%;
+        transform: rotate(-1260deg);
+        background: blue;}
+    100%{left: 44.5%;
+        top: 46%;
+        transform: rotate(-1440deg);
+        background: yellow;}
+}
+
+@keyframes cuatro {
+    12.5%{left: 48%;
+        top: 60%;
+        transform: rotate(-180deg);
+        background: yellow;}
+    25%{left: 44.5%;
+        top: 46%;
+        transform: rotate(-360deg);
+        background: red;}
+    37.5%{left: 37%;
+        top: 40.5%;
+        transform: rotate(-540deg);
+        background: lawngreen;}
+    50%{left: 44.5%;
+        top: 34%;
+        transform: rotate(-720deg);
+        background: blue;}
+    62.5%{left: 48%;
+        top: 19%;
+        transform: rotate(-900deg);
+        background: yellow;}
+    75%{left: 50.5%;
+        top: 34%;
+        transform: rotate(-1080deg);
+        background: red;}
+    87.5%{left: 58%;
+        top: 40.5%;
+        transform: rotate(-1260deg);
+        background: lawngreen;}
+    100%{left: 50.5%;
+        top: 46%;
+        transform: rotate(-1440deg);
+        background: blue;}
+}
+
+#one{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    left: 44.5%;
+    top: 34%;
+    background: red;
+    animation: uno;
+    animation-duration: 10s;
+}
+
+#two{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    left: 50.5%;
+    top: 34%;
+    background: lawngreen;
+    animation: dos;
+    animation-duration: 10s;
+}
+
+#three{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    left: 44.5%;
+    top: 46%;
+    background: yellow;
+    animation: tres;
+    animation-duration: 10s;
+}
+
+#four{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    left: 50.5%;
+    top: 46%;
+    background: blue;
+    animation: cuatro;
+    animation-duration: 10s;
+}

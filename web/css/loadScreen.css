@@ -1,0 +1,119 @@
+@keyframes uno {
+    25%{left: 50.5%;
+        top: 34%;
+        transform: rotate(-90deg);
+        background: lawngreen;}
+    50%{left: 50.5%;
+        top: 46%;
+        transform: rotate(-180deg);
+        background: blue;}
+    75%{left: 44.5%;
+        top: 46%;
+        transform: rotate(-270deg);
+        background: yellow;}
+    100%{left: 44.5%;
+        top: 34%;
+        transform: rotate(-360deg);
+        background: red;}
+}
+
+@keyframes dos {
+    25%{left: 50.5%;
+        top: 46%;
+        transform: rotate(-90deg);
+        background: blue;}
+    50%{left: 44.5%;
+        top: 46%;
+        transform: rotate(-180deg);
+        background: yellow;}
+    75%{left: 44.5%;
+        top: 34%;
+        transform: rotate(-270deg);
+        background: red;}
+    100%{left: 50.5%;
+        top: 34%;
+        transform: rotate(-360deg);
+        background: lawngreen;}
+}
+
+@keyframes tres {
+    25%{left: 44.5%;
+        top: 34%;
+        transform: rotate(-90deg);
+        background: red;}
+    50%{left: 50.5%;
+        top: 34%;
+        transform: rotate(-180deg);
+        background: lawngreen;}
+    75%{left: 50.5%;
+        top: 46%;
+        transform: rotate(-270deg);
+        background: blue;}
+    100%{left: 44.5%;
+        top: 46%;
+        transform: rotate(-360deg);
+        background: yellow;}
+}
+
+@keyframes cuatro {
+    25%{left: 44.5%;
+        top: 46%;
+        transform: rotate(-90deg);
+        background: yellow;}
+    50%{left: 44.5%;
+        top: 34%;
+        transform: rotate(-180deg);
+        background: red;}
+    75%{left: 50.5%;
+        top: 34%;
+        transform: rotate(-270deg);
+        background: lawngreen;}
+    100%{left: 50.5%;
+        top: 46%;
+        transform: rotate(-360deg);
+        background: blue;}
+}
+
+#one{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    left: 44.5%;
+    top: 34%;
+    background: red;
+    animation: uno;
+    animation-duration: 4s;
+}
+
+#two{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    left: 50.5%;
+    top: 34%;
+    background: lawngreen;
+    animation: dos;
+    animation-duration: 4s;
+}
+
+#three{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    left: 44.5%;
+    top: 46%;
+    background: yellow;
+    animation: tres;
+    animation-duration: 4s;
+}
+
+#four{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    left: 50.5%;
+    top: 46%;
+    background: blue;
+    animation: cuatro;
+    animation-duration: 4s;
+}

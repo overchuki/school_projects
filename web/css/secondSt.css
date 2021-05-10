@@ -1,0 +1,29 @@
+.myPanel {
+	margin: 3%;
+	border: 1px solid #398770;
+	border-radius: 5px;
+	box-shadow: 0 0 4px #999;
+}
+
+.myPanel .header {
+	background: #60E6BE;
+	border-radius: 4.5px 4.5px 0 0;
+	color: white;
+	padding: 10px 20px 5px 20px;
+}
+
+.myPanel .body {
+	padding: 10px 20px;
+}
+
+.myPanel .showOnHover {
+	display: none;
+}
+
+.myPanel:hover {
+	box-shadow: 5px 5px 5px black;
+}
+
+.myPanel:hover .showOnHover {
+	display: inline-block;
+}
